@@ -30,7 +30,7 @@
     "@nestjs/jwt": "^11.0.0",
     "@nestjs/microservices": "^11.1.5",
     "@nestjs/platform-express": "^11.1.5",
-    "@nestjs/platform-fastify": "^11.1.5",
+    "@nestjs/platform-fastify": "^11.1.12",
     "@nestjs/swagger": "^11.2.0",
     "@ngneat/falso": "^8.0.0",
     "@prisma/client": "^6.0.0",
